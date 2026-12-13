@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="大紅花 Hibiscus rosa-sinensis">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDF2F2"/>
+      <stop offset="100%" stop-color="#EFE4E1"/>
+    </linearGradient>
+    <radialGradient id="hibPetal" cx="40%" cy="60%" r="70%">
+      <stop offset="0%" stop-color="#991B1B"/>
+      <stop offset="45%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Serrated glossy green leaves -->
+  <g fill="#25603E" stroke="#153B25" stroke-width="2.5">
+    <path d="M270 390 C190 420, 145 360, 170 300 C200 265, 255 290, 290 350 Z"/>
+    <path d="M510 385 C585 430, 645 385, 625 320 C595 275, 535 295, 500 355 Z"/>
+    <path d="M350 440 C310 515, 395 560, 445 510 C455 465, 415 430, 350 440 Z"/>
+  </g>
+  <!-- 5 broad overlapping red hibiscus petals -->
+  <g transform="translate(390,290)">
+    <g transform="rotate(0)">
+      <path d="M0 0 C-72 -45, -90 -155, 0 -170 C90 -155, 72 -45, 0 0 Z" fill="url(#hibPetal)" stroke="#9F1239" stroke-width="2"/>
+    </g>
+    <g transform="rotate(72)">
+      <path d="M0 0 C-72 -45, -90 -155, 0 -170 C90 -155, 72 -45, 0 0 Z" fill="url(#hibPetal)" stroke="#9F1239" stroke-width="2"/>
+    </g>
+    <g transform="rotate(144)">
+      <path d="M0 0 C-72 -45, -90 -155, 0 -170 C90 -155, 72 -45, 0 0 Z" fill="url(#hibPetal)" stroke="#9F1239" stroke-width="2"/>
+    </g>
+    <g transform="rotate(216)">
+      <path d="M0 0 C-72 -45, -90 -155, 0 -170 C90 -155, 72 -45, 0 0 Z" fill="url(#hibPetal)" stroke="#9F1239" stroke-width="2"/>
+    </g>
+    <g transform="rotate(288)">
+      <path d="M0 0 C-72 -45, -90 -155, 0 -170 C90 -155, 72 -45, 0 0 Z" fill="url(#hibPetal)" stroke="#9F1239" stroke-width="2"/>
+    </g>
+    <circle cx="0" cy="0" r="26" fill="#7F1D1D"/>
+    <!-- Prominent monadelphous stamen column -->
+    <path d="M0 0 Q55 -48 135 -92" fill="none" stroke="#FDA4AF" stroke-width="10" stroke-linecap="round"/>
+    <g fill="#FACC15">
+      <circle cx="90" cy="-64" r="6"/>
+      <circle cx="105" cy="-58" r="6"/>
+      <circle cx="100" cy="-82" r="6"/>
+      <circle cx="116" cy="-74" r="6"/>
+      <circle cx="112" cy="-94" r="6"/>
+      <circle cx="126" cy="-84" r="6"/>
+    </g>
+    <!-- 5 velvety red stigma pads at tip -->
+    <g fill="#9F1239">
+      <circle cx="142" cy="-96" r="7"/>
+      <circle cx="136" cy="-106" r="6"/>
+      <circle cx="148" cy="-85" r="6"/>
+    </g>
+  </g>
+  <rect x="24" y="24" width="752" height="552" rx="14" fill="none" stroke="#BE123C" stroke-opacity="0.16" stroke-width="2"/>
+</svg>

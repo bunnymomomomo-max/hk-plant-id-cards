@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="雞蛋花 Plumeria rubra">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBF9EE"/>
+      <stop offset="100%" stop-color="#ECEAD8"/>
+    </linearGradient>
+    <radialGradient id="frangiPetal" cx="25%" cy="80%" r="85%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="38%" stop-color="#FDE047"/>
+      <stop offset="72%" stop-color="#FFFDF5"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Thick succulent leaves radiating behind -->
+  <g fill="#2E6B47" stroke="#1C452D" stroke-width="2.5">
+    <path d="M360 330 C250 315, 130 355, 110 420 C165 445, 290 420, 360 330 Z"/>
+    <path d="M440 325 C545 305, 670 340, 695 405 C640 435, 515 415, 440 325 Z"/>
+    <path d="M405 365 C375 450, 385 525, 435 550 C475 510, 465 435, 405 365 Z"/>
+  </g>
+  <!-- Pinwheel 5-petal Frangipani flower -->
+  <g transform="translate(400,280)">
+    <g transform="rotate(0)">
+      <path d="M0 0 C-22 -55, -52 -135, 8 -165 C62 -162, 65 -72, 0 0 Z" fill="url(#frangiPetal)" stroke="#D6CDB8" stroke-width="2"/>
+    </g>
+    <g transform="rotate(72)">
+      <path d="M0 0 C-22 -55, -52 -135, 8 -165 C62 -162, 65 -72, 0 0 Z" fill="url(#frangiPetal)" stroke="#D6CDB8" stroke-width="2"/>
+    </g>
+    <g transform="rotate(144)">
+      <path d="M0 0 C-22 -55, -52 -135, 8 -165 C62 -162, 65 -72, 0 0 Z" fill="url(#frangiPetal)" stroke="#D6CDB8" stroke-width="2"/>
+    </g>
+    <g transform="rotate(216)">
+      <path d="M0 0 C-22 -55, -52 -135, 8 -165 C62 -162, 65 -72, 0 0 Z" fill="url(#frangiPetal)" stroke="#D6CDB8" stroke-width="2"/>
+    </g>
+    <g transform="rotate(288)">
+      <path d="M0 0 C-22 -55, -52 -135, 8 -165 C62 -162, 65 -72, 0 0 Z" fill="url(#frangiPetal)" stroke="#D6CDB8" stroke-width="2"/>
+    </g>
+    <circle cx="0" cy="0" r="14" fill="#D97706"/>
+  </g>
+  <rect x="24" y="24" width="752" height="552" rx="14" fill="none" stroke="#B45309" stroke-opacity="0.16" stroke-width="2"/>
+</svg>

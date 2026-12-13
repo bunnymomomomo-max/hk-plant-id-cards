@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="鳳凰木 Delonix regia">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBF5EC"/>
+      <stop offset="100%" stop-color="#EDE9DA"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Feathery bipinnate fern-like foliage -->
+  <g stroke="#2F6E49" stroke-width="3" fill="none" opacity="0.85">
+    <path d="M120 480 Q250 380 390 340"/>
+    <path d="M680 470 Q560 390 430 350"/>
+  </g>
+  <g fill="#3E8258" opacity="0.82">
+    <ellipse cx="180" cy="410" rx="22" ry="7" transform="rotate(-35 180 410)"/>
+    <ellipse cx="215" cy="390" rx="22" ry="7" transform="rotate(-35 215 390)"/>
+    <ellipse cx="250" cy="372" rx="22" ry="7" transform="rotate(-35 250 372)"/>
+    <ellipse cx="205" cy="445" rx="22" ry="7" transform="rotate(20 205 445)"/>
+    <ellipse cx="242" cy="426" rx="22" ry="7" transform="rotate(20 242 426)"/>
+    <ellipse cx="595" cy="405" rx="22" ry="7" transform="rotate(35 595 405)"/>
+    <ellipse cx="560" cy="388" rx="22" ry="7" transform="rotate(35 560 388)"/>
+    <ellipse cx="525" cy="372" rx="22" ry="7" transform="rotate(35 525 372)"/>
+    <ellipse cx="575" cy="442" rx="22" ry="7" transform="rotate(-20 575 442)"/>
+  </g>
+  <!-- Fiery Delonix regia flower cluster -->
+  <g transform="translate(405,270)">
+    <!-- 4 scarlet-orange spoon petals -->
+    <g transform="rotate(72)">
+      <path d="M0 0 L0 -65 C-45 -85, -55 -148, 0 -158 C55 -148, 45 -85, 0 -65 Z" fill="#EA431F" stroke="#B91C1C" stroke-width="2"/>
+    </g>
+    <g transform="rotate(144)">
+      <path d="M0 0 L0 -65 C-45 -85, -55 -148, 0 -158 C55 -148, 45 -85, 0 -65 Z" fill="#EF4444" stroke="#B91C1C" stroke-width="2"/>
+    </g>
+    <g transform="rotate(216)">
+      <path d="M0 0 L0 -65 C-45 -85, -55 -148, 0 -158 C55 -148, 45 -85, 0 -65 Z" fill="#EF4444" stroke="#B91C1C" stroke-width="2"/>
+    </g>
+    <g transform="rotate(288)">
+      <path d="M0 0 L0 -65 C-45 -85, -55 -148, 0 -158 C55 -148, 45 -85, 0 -65 Z" fill="#EA431F" stroke="#B91C1C" stroke-width="2"/>
+    </g>
+    <!-- Signature upper standard petal (white/yellow with red spots) -->
+    <path d="M0 0 L0 -68 C-50 -90, -60 -162, 0 -174 C60 -162, 50 -90, 0 -68 Z" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+    <circle cx="-12" cy="-120" r="6" fill="#DC2626"/>
+    <circle cx="14" cy="-128" r="5" fill="#DC2626"/>
+    <circle cx="0" cy="-145" r="7" fill="#EA580C"/>
+    <circle cx="-18" cy="-140" r="4" fill="#DC2626"/>
+    <circle cx="18" cy="-108" r="5" fill="#EA580C"/>
+    <!-- Long red stamens -->
+    <g stroke="#DC2626" stroke-width="3" stroke-linecap="round">
+      <line x1="0" y1="0" x2="-35" y2="78"/>
+      <line x1="0" y1="0" x2="-12" y2="88"/>
+      <line x1="0" y1="0" x2="14" y2="88"/>
+      <line x1="0" y1="0" x2="36" y2="75"/>
+    </g>
+    <circle cx="0" cy="0" r="10" fill="#FDE047"/>
+  </g>
+  <rect x="24" y="24" width="752" height="552" rx="14" fill="none" stroke="#EA431F" stroke-opacity="0.16" stroke-width="2"/>
+</svg>
